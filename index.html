@@ -7,7 +7,7 @@
   <meta name="description" content="Xinxiu Wang, doctoral student in Operations Management at the University of Miami. Research in online learning, inventory and revenue management, and responsible supply chains.">
   <title>Xinxiu Wang | Operations Management</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261111-portrait">
+  <link rel="stylesheet" href="style.css?v=20261225-jmp">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -21,7 +21,7 @@
           <p>My research uses online learning, stochastic models, and game theory to study inventory and pricing decisions and socially responsible supply chains. I am particularly interested in how firms' decisions shape the information they observe and the behavior of customers and supply chain partners.</p>
           <p>I am on the <strong>2026–27 academic job market</strong>.</p>
           <p>Email: xxw673 [at] miami.edu</p>
-          <p class="cv-link">[<a href="files/CV_Xinxiu_Wang.pdf?v=20261219-responsibility">Curriculum Vitae</a>] [<a href="https://scholar.google.com/citations?user=NU0uACcAAAAJ">Google Scholar</a>]</p>
+          <p class="cv-link">[<a href="files/CV_Xinxiu_Wang.pdf?v=20261225-review">Curriculum Vitae</a>] [<a href="https://scholar.google.com/citations?user=NU0uACcAAAAJ">Google Scholar</a>]</p>
         </div>
       </div>
     </section>
@@ -32,19 +32,22 @@
         <li><strong>Applications:</strong> Inventory management, revenue management, socially responsible operations, and the OM–marketing interface.</li>
       </ul>
     </section>
-    <section id="research" aria-labelledby="papers-title">
-      <h2 id="papers-title">Working Papers</h2>
-      <ol class="paper-list">
-        <li class="paper">
-          <p class="paper-title"><strong><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7693925">Replenishment and Rationing with Two Priority Classes: Asymptotic Optimality and Discontinuity-Aware Online Learning</a></strong> <span class="paper-status">(Job market paper)</span></p>
+    <section id="job-market-paper" aria-labelledby="jmp-title">
+      <h2 id="jmp-title">Job Market Paper</h2>
+        <div class="paper jmp">
+          <p class="paper-title"><strong><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7693925">Replenishment and Rationing with Two Priority Classes: Asymptotic Optimality and Discontinuity-Aware Online Learning</a></strong> <span class="paper-status">(Under review)</span></p>
           <p class="authors"><strong>Xinxiu Wang</strong>, Cong Shi, and Xin Geng</p>
           <details>
             <summary>[Abstract]</summary>
             <p class="abstract">We study joint replenishment and rationing in a capacitated inventory system with two priority classes and fixed ordering costs. Deterministic high-priority demand must be met each period, whereas stochastic low-priority demand may be lost. We focus on (s, k, S) policies, which order up to S when inventory falls below s and reserve inventory for k periods of future high-priority demand. Under full distributional information, a fluid approximation shows that this policy class is first-order asymptotically optimal, justifying it as the learning benchmark. For online learning, where the low-priority demand distribution is unknown, a key analytical challenge is that rationing can make the objective discontinuous, breaking the Lipschitz argument for uniform grids used in the existing literature. Because the discontinuities stem from a few known inventory levels, our discontinuity-aware grid adds exactly these levels to a uniform grid and restores approximation error proportional to the mesh size. To learn from censored sales, we collect data under the grid policy offering the most inventory to low-priority demand. Its sales, censored or not, exactly reconstruct a replenishment cycle of every grid policy. We develop GRACE (Grid-based Replay with Adaptive Candidate Elimination), which draws its data-collection policies from the surviving candidates and attains regret O(√(T log T)) while revising its policy only logarithmically often. A lower bound on a censored-newsvendor subclass shows this rate is optimal up to a logarithmic factor. Numerically, GRACE outperforms an explore-then-commit baseline when lost-sales penalties are moderate or high.</p>
           </details>
-        </li>
+        </div>
+    </section>
+    <section id="research" aria-labelledby="papers-title">
+      <h2 id="papers-title">Working Papers</h2>
+      <ol class="paper-list">
         <li class="paper">
-          <p class="paper-title"><strong><a href="files/food-loss-abstract.pdf">Direct Selling under Yield Uncertainty and Its Impact on Food Loss</a></strong></p>
+          <p class="paper-title"><strong><a href="files/food-loss-abstract.pdf">Direct Selling under Yield Uncertainty and Its Impact on Food Loss</a></strong> <span class="paper-status">(Under review)</span></p>
           <p class="authors">with Xin Geng</p>
           <details>
             <summary>[Abstract]</summary>
@@ -52,7 +55,7 @@
           </details>
         </li>
         <li class="paper">
-          <p class="paper-title"><strong>Online Learning for Dynamic Pricing with Endogenous Reviews</strong></p>
+          <p class="paper-title"><strong>Online Learning for Dynamic Pricing with Endogenous Reviews</strong> <span class="paper-status">(Under review)</span></p>
           <p class="authors"><strong>Xinxiu Wang</strong></p>
           <details>
             <summary>[Abstract]</summary>
@@ -68,7 +71,7 @@
           </details>
         </li>
         <li class="paper">
-          <p class="paper-title"><strong>Joint Pricing and Inventory Learning under Censored Demand: A Lower-Tail Correction Approach</strong> <span class="paper-status">(Working paper)</span></p>
+          <p class="paper-title"><strong>Joint Pricing and Inventory Learning under Censored Demand: A Lower-Tail Correction Approach</strong></p>
           <p class="authors">with Xin Geng, Cong Shi, and Nan Yang</p>
           <details>
             <summary>[Abstract]</summary>
